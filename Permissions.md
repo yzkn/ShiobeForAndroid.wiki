@@ -1,0 +1,22 @@
+* ネットワーク通信
+ * android.permission.ACCESS_NETWORK_STATE
+ * android.permission.ACCESS_WIFI_STATE
+ * android.permission.INTERNET
+* ネットワーク自動再接続機能のため
+ * android.permission.CHANGE_NETWORK_STATE
+ * android.permission.CHANGE_WIFI_STATE
+* 位置情報
+ * android.permission.ACCESS_COARSE_LOCATION
+ * android.permission.ACCESS_FINE_LOCATION
+ * android.permission.ACCESS_MOCK_LOCATION
+* 設定保存読出・Exif消去機能・フォント変更等のための，ストレージへのアクセス
+ * android.permission.READ_EXTERNAL_STORAGE
+ * android.permission.WRITE_EXTERNAL_STORAGE
+* 通知時のバイブレーション機能のため
+ * android.permission.VIBRATE
+* ログイン情報の暗号化のためのキーの種を生成するための端末固有の値を取得
+ * android.permission.READ_PHONE_STATE
+* ホーム画面へTL画面へのショートカットを追加するため
+ * com.android.launcher.permission.INSTALL_SHORTCUT
+* GoogleMapsを表示するため
+ * com.google.android.providers.gsf.permission.READ_GSERVICES
